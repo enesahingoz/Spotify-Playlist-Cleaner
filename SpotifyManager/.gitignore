@@ -1,0 +1,25 @@
+# Compiled executables & build outputs
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+out/
+release/
+
+# IDE & editor files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Local backups & config (never commit user secrets/backups)
+config.json
+backups/
+*.backup.json
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
